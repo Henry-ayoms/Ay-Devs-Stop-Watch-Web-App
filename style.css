@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(images/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.header{
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    padding: 5px;
+}
+
+.stopwatch{
+    width: 90%;
+    max-width: 600px;
+    background: transparent, ;
+    text-align: center;
+    padding: 40px 0;
+    color: white;
+    margin: 200px auto 0;
+    border: 4px solid white;
+    border-radius: 45px;
+    box-shadow: 0 10px 10px rgb(0,0,0,0.2);
+}
+
+.stopwatch h1{
+    margin: 40px;
+    font-size: 64px;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btns img{
+    width: 50px;
+    margin: 0 20px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.btns img:hover{
+    transform: scale(1.25);
+}
+
+.btns img:nth-child(2){
+    width: 80px;
+}
+
